@@ -1,0 +1,33 @@
+# Dungeon Explorer｜地城探索
+
+**中文** | [English](#english)
+
+用 JavaScript 和 Canvas 製作的網頁地城探索小遊戲，開發中。
+
+## 進度
+
+- [x] 第 1 階段：網格地圖、玩家移動、牆壁碰撞
+- [ ] 第 2 階段：隨機生成地圖
+- [ ] 第 3 階段：敵人與尋路演算法
+- [ ] 第 4 階段：勝負條件、線上試玩連結
+
+## 如何執行
+
+用瀏覽器打開 `index.html`，以方向鍵或 WASD 移動。
+
+---
+
+## English
+
+A web dungeon exploration game built with JavaScript and Canvas. Work in progress.
+
+### Progress
+
+- [x] Stage 1: grid map, player movement, wall collision
+- [ ] Stage 2: random map generation
+- [ ] Stage 3: enemies and pathfinding
+- [ ] Stage 4: win/lose conditions, online demo link
+
+### How to run
+
+Open `index.html` in a browser. Move with the arrow keys or WASD.
