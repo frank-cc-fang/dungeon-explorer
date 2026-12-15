@@ -9,9 +9,17 @@
 <body>
 <main>
   <h1>Dungeon Explorer</h1>
-  <p class="sub">方向鍵或 WASD 移動，避開紅色敵人，按 R 重來 / Arrow keys or WASD to move, avoid the red enemies, R to restart</p>
+  <p class="sub">方向鍵或 WASD 移動，走到綠色出口過關 / Arrow keys or WASD to move, reach the green exit</p>
+  <p class="info">關卡 Level: <span id="level">1</span> ｜ 最高 Best: <span id="best">1</span> ｜ 步數 Steps: <span id="steps">0</span></p>
   <canvas id="game" tabindex="0" aria-label="遊戲畫面"></canvas>
-  <p class="info">步數 Steps: <span id="steps">0</span></p>
+  <p class="legend">金色圓點是你，紅色方塊是敵人，綠色方塊是出口 / Gold = you, red = enemy, green = exit</p>
+  <div class="pad" aria-label="觸控按鈕 Touch controls">
+    <button data-dir="0,-1" class="up" aria-label="上 Up">▲</button>
+    <button data-dir="-1,0" class="left" aria-label="左 Left">◀</button>
+    <button data-dir="0,1" class="down" aria-label="下 Down">▼</button>
+    <button data-dir="1,0" class="right" aria-label="右 Right">▶</button>
+  </div>
+  <button id="restart" class="restart">重新開始 / Restart (R)</button>
 </main>
 <script src="game.js"></script>
 </body>
